@@ -20,6 +20,7 @@ const upload = multer({
   }
 });
 
+
 // @route POST /api/upload/resume
 router.post('/resume', protect, upload.single('resume'), async (req, res) => {
   try {
